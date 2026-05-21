@@ -77,7 +77,7 @@ export default function App() {
         <header className="header">
           <h1>Dashboard Monitoring PLTS</h1>
           <p>
-            Dataset Solar Plant ? MQTT Broker ? Node.js Backend ? React Dashboard
+            Sistem Monitoring Pembangkit Listrik Tenaga Surya menggunakan Dataset dan Web Dashboard
           </p>
         </header>
 
@@ -93,8 +93,8 @@ export default function App() {
           <Card title="AC Power" value={`${Number(sensor.acPower || 0).toFixed(2)} kW`} />
           <Card title="DC Power" value={`${Number(sensor.dcPower || 0).toFixed(2)} kW`} />
           <Card title="Irradiation" value={`${Number(sensor.irradiation || 0).toFixed(4)}`} />
-          <Card title="Ambient Temp" value={`${Number(sensor.ambientTemperature || 0).toFixed(2)} °C`} />
-          <Card title="Module Temp" value={`${Number(sensor.moduleTemperature || 0).toFixed(2)} °C`} />
+          <Card title="Ambient Temp" value={`${Number(sensor.ambientTemperature || 0).toFixed(2)} ï¿½C`} />
+          <Card title="Module Temp" value={`${Number(sensor.moduleTemperature || 0).toFixed(2)} ï¿½C`} />
           <Card title="Daily Yield" value={`${Number(sensor.dailyYield || 0).toFixed(2)}`} />
           <Card title="Inverter Count" value={sensor.inverterCount || 0} />
           <Card title="Relay" value={sensor.relay ? "ON" : "OFF"} />
